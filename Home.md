@@ -5,17 +5,22 @@ Welcome to the comprehensive documentation for the **Stake Engine Client** - a l
 ## 📚 Documentation Index
 
 ### Getting Started
-- **[Installation & Setup](Getting-Started)** - How to install and configure the client
-- **[Quick Start Guide](Quick-Start)** - Jump straight into using the client
+- **[Getting Started with Demo](Getting-Started)** - Set up and test with Stake Engine console
+- **[Package Integration](Package-Integration)** - Install and use in your own project
 - **[URL Parameters](URL-Parameters)** - Browser-friendly configuration
 
 ### API Reference
 - **[requestAuthenticate](requestAuthenticate)** - Player authentication
-- **[requestBet](requestBet)** - Place bets and start rounds  
+- **[requestBet](requestBet)** - Place bets and start rounds
 - **[requestEndRound](requestEndRound)** - End betting rounds
 - **[requestBalance](requestBalance)** - Get player balance
 - **[requestEndEvent](requestEndEvent)** - Track game events
+- **[requestReplay](requestReplay)** - Fetch historical bet data for replay
 - **[requestForceResult](requestForceResult)** - Search for specific results (testing)
+
+### Replay Mode
+- **[requestReplay](requestReplay)** - Fetch replay data from RGS
+- **[Replay Helpers](Replay-Helpers)** - `isReplayMode()` and `getReplayUrlParams()`
 
 ### Advanced Usage
 - **[StakeEngineClient Class](StakeEngineClient-Class)** - Custom client instances
@@ -43,6 +48,7 @@ Welcome to the comprehensive documentation for the **Stake Engine Client** - a l
 - **🔧 Configurable** - Low-level access for custom implementations
 - **💰 Smart Conversion** - Automatic amount conversion between formats
 - **🌐 Browser Friendly** - URL parameter fallback for easy integration
+- **🔄 Replay Support** - Fetch and replay historical bet data
 
 ## 📦 Installation
 
@@ -71,15 +77,15 @@ console.log('Payout:', bet.round?.payoutMultiplier);
 
 ## 🔗 Links
 
-- **[GitHub Repository](https://github.com/fuR-Gaming/stake-engine-client)**
+- **[GitHub Repository](https://github.com/raw-fun-gaming/stake-engine-client)**
 - **[npm Package](https://www.npmjs.com/package/stake-engine-client)**
-- **[Releases](https://github.com/fuR-Gaming/stake-engine-client/releases)**
-- **[Issues](https://github.com/fuR-Gaming/stake-engine-client/issues)**
+- **[Releases](https://github.com/raw-fun-gaming/stake-engine-client/releases)**
+- **[Issues](https://github.com/raw-fun-gaming/stake-engine-client/issues)**
 
 ## 📄 License
 
-MIT License - see the [LICENSE](https://github.com/fuR-Gaming/stake-engine-client/blob/main/LICENSE) file for details.
+MIT License - see the [LICENSE](https://github.com/raw-fun-gaming/stake-engine-client/blob/main/LICENSE) file for details.
 
 ---
 
-**Need help?** Check the [Common Issues](Common-Issues) page or [create an issue](https://github.com/fuR-Gaming/stake-engine-client/issues/new) on GitHub.
+**Need help?** Check the [Common Issues](Common-Issues) page or [create an issue](https://github.com/raw-fun-gaming/stake-engine-client/issues/new) on GitHub.

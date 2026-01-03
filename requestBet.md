@@ -14,9 +14,9 @@ requestBet(options: BetOptions): Promise<PlayResponse>
 
 | Property | Type | Required | Description |
 |----------|------|----------|-------------|
-| `currency` | `string` | ✅ | Currency code (e.g., 'USD', 'EUR') |
 | `amount` | `number` | ✅ | Bet amount in dollars (e.g., 1.00 for $1) |
 | `mode` | `string` | ✅ | Bet mode (e.g., 'base', 'bonus', 'freespin') |
+| `currency` | `string` | ❌ | Currency code (from URL param if not provided, defaults to 'USD') |
 | `sessionID` | `string` | ❌ | Player session ID (from URL param if not provided) |
 | `rgsUrl` | `string` | ❌ | RGS server hostname (from URL param if not provided) |
 
@@ -24,6 +24,7 @@ requestBet(options: BetOptions): Promise<PlayResponse>
 
 - `sessionID` from `sessionID` URL parameter
 - `rgsUrl` from `rgs_url` URL parameter
+- `currency` from `currency` URL parameter (defaults to 'USD')
 
 ## 🔄 Return Value
 
@@ -60,11 +61,10 @@ interface PlayResponse {
 ```typescript
 import { requestBet } from 'stake-engine-client';
 
-// URL: https://game.com/play?sessionID=player-123&rgs_url=api.stakeengine.com
+// URL: https://game.com/play?sessionID=player-123&rgs_url=api.stakeengine.com&currency=USD
 const bet = await requestBet({
-  currency: 'USD',
   amount: 1.00,      // $1.00 bet
-  mode: 'base'       // Base game mode
+  mode: 'base'       // Base game mode, currency from URL param
 });
 
 if (bet.status?.statusCode === 'SUCCESS') {
